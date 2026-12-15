@@ -149,3 +149,9 @@ html[data-still] *,html[data-still] *::before,html[data-still] *::after{animatio
 .dnote{margin:0;padding:12px 16px;border:1px solid var(--warn);border-radius:12px;background:color-mix(in srgb,var(--warn) 12%,transparent);color:var(--ink)!important}
 .dbar{position:sticky;top:0;z-index:30;padding:10px 22px;font-size:15px;line-height:1.45;background:color-mix(in srgb,var(--warn) 18%,var(--bg));border-bottom:1px solid var(--warn);color:var(--ink)}.dbar a{font-weight:600;white-space:nowrap}
 @media(max-width:640px){.dbar{padding:9px 14px;font-size:14px}}
+/* reviews and client login */
+.rvh{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:center}.rvs{margin-top:20px}.rvs figure{margin:0}.rvs blockquote{margin:12px 0 16px}.rvs figcaption{padding:0;font-size:14px}.rvs b{display:block;color:var(--ink);font-size:16px}.st5{color:#e0a21a;font-size:20px;letter-spacing:2px}
+.rv0{display:flex;flex-wrap:wrap;gap:20px 40px;align-items:center;justify-content:space-between;padding:clamp(24px,4vw,44px)}.rv0>div{flex:1 1 320px}
+.stars{display:flex;gap:4px;position:relative}.stars legend{padding-bottom:4px}.stars label{display:block;position:relative;cursor:pointer;font-size:38px;line-height:44px;width:44px;text-align:center;color:var(--cO)}.stars input{position:absolute;inset:0;width:44px;height:44px;opacity:0;cursor:pointer}.stars label:has(input:checked),.stars label:has(~label input:checked){color:#e0a21a}.stars label:has(:focus-visible){outline:3px solid #4a90e2;border-radius:8px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.fine{font-size:14px;margin:0 0 16px}.after{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}form.card>.task{align-items:flex-start;font-size:15px}form.card>.task input{flex:none;margin-top:3px}
+form.card .fg+label,form.card .fg+datalist+label{margin-top:16px}
