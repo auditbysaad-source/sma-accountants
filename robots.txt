@@ -1,2 +1,3 @@
 User-agent: *
 Allow: /
+Sitemap: https://auditbysaad-source.github.io/sma-accountants/sitemap.xml
