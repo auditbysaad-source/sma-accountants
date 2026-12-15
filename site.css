@@ -145,3 +145,7 @@ html[data-still] *,html[data-still] *::before,html[data-still] *::after{animatio
 @keyframes up{from{scale:1 0}}
 @media(max-width:640px){.vz{padding:14px 12px}.vz .stack thead{display:table-header-group}.vz .stack tr{display:table-row}.vz .stack td{display:table-cell;border-bottom:1px solid var(--line);padding:9px 3px;text-align:left}.vz .stack td.r{text-align:right}.vz .stack td[data-l]::before{content:none}.vz .stack td:empty{display:table-cell}.vz th{padding:6px 3px}.vz table{font-size:13px}.vz .bdg{padding:1px 7px}.vz[data-viz=bookkeeping] :is(th,td):nth-child(1),.vz[data-viz=management-accounts] :is(th,td):nth-child(4),.vz[data-viz=payables-receivables] :is(th,td):nth-child(2){display:none}.svframe{padding:10px}.vz[data-viz=monthly-statements] table{font-size:12px}}
 @media(max-width:640px){.pair{grid-template-columns:minmax(0,1fr)}.eq b{font-size:13px}}
+/* demo notice */
+.dnote{margin:0;padding:12px 16px;border:1px solid var(--warn);border-radius:12px;background:color-mix(in srgb,var(--warn) 12%,transparent);color:var(--ink)!important}
+.dbar{position:sticky;top:0;z-index:30;padding:10px 22px;font-size:15px;line-height:1.45;background:color-mix(in srgb,var(--warn) 18%,var(--bg));border-bottom:1px solid var(--warn);color:var(--ink)}.dbar a{font-weight:600;white-space:nowrap}
+@media(max-width:640px){.dbar{padding:9px 14px;font-size:14px}}
