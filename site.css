@@ -156,3 +156,7 @@ html[data-still] *,html[data-still] *::before,html[data-still] *::after{animatio
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}.fine{font-size:14px;margin:0 0 16px}.after{margin-top:22px;border-top:1px solid var(--line);padding-top:18px}form.card>.task{align-items:flex-start;font-size:15px}form.card>.task input{flex:none;margin-top:3px}
 form.card .fg+label,form.card .fg+datalist+label{margin-top:16px}
 .rvs blockquote{white-space:pre-line}.rvs.one .card{padding:clamp(24px,4vw,44px)}.rvs.one blockquote{font-size:18px;max-width:75ch}
+/* admin */
+#adm{max-width:980px;margin:auto}.adlog{max-width:440px;margin:6vh auto}.adlog h1{font-size:30px}.adlog .btn{width:100%}.adtop,.adh,.adtabs{display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;align-items:flex-start}.adtop .row{margin:0}.adtop h1{font-size:34px}.adtabs{margin:8px 0 18px;align-items:center}.adtabs input{width:200px}.adl{display:grid;gap:16px}.adl blockquote{margin:14px 0;white-space:pre-line;overflow-wrap:anywhere}.adh b{font-size:18px}.adh p{margin:2px 0 0}.adq{display:flex;flex-wrap:wrap;gap:12px;align-items:center}.adq .task{flex:1 1 100%;font-size:15px}.addl{display:grid;grid-template-columns:minmax(110px,200px) 1fr;gap:6px 16px}.addl dd{margin:0;overflow-wrap:anywhere}.adnew{outline:2px solid var(--c1)}
+@media(max-width:640px){.adtabs input{width:100%}}
+.adh>div:first-child{flex:1 1 200px}@media(max-width:640px){.addl{grid-template-columns:105px 1fr}}
