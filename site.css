@@ -162,3 +162,8 @@ form.card .fg+label,form.card .fg+datalist+label{margin-top:16px}
 .adh>div:first-child{flex:1 1 200px}@media(max-width:640px){.addl{grid-template-columns:105px 1fr}}
 #nf{margin-bottom:18px}#nf h2{font-size:22px}
 .rvs.g2{align-items:start}
+/* sample report and free check */
+.try .card{display:flex;flex-direction:column}.try .card>.row{margin-top:auto;padding-top:22px}.pgs{position:relative;display:block;height:300px;overflow:hidden;border-radius:12px;background:radial-gradient(closest-side at 70% 20%,#34609a,transparent),#142b49;margin:-8px -8px 20px}.pgs img{position:absolute;width:210px;border-radius:5px;box-shadow:0 18px 34px -12px rgba(0,0,0,.7);transition:translate .4s}.pgs img:first-child{left:12%;top:30px;rotate:-4deg;z-index:1}.pgs img:last-child{right:10%;top:54px;rotate:5deg}.try .card:hover .pgs img:first-child{translate:-6px -8px}.try .card:hover .pgs img:last-child{translate:8px -4px}
+.chk{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}.chk b{font:700 clamp(84px,11vw,128px)/.95 Montserrat,sans-serif;letter-spacing:-.04em;background:linear-gradient(#4a90e2,#2c6cb8);-webkit-background-clip:text;background-clip:text;color:transparent}.chk span{font:600 20px Montserrat,sans-serif}
+.rep{gap:44px 32px}.rep figure{margin:0}.rep img{display:block;width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:var(--sh)}.rep figcaption{padding:16px 0 0;font-size:16px}
+@media(max-width:640px){.pgs{height:260px}.pgs img{width:170px}}

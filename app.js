@@ -216,7 +216,7 @@ $$('form[data-send]').forEach(f=>{const er=$('.err',f),af=$('.after',f),bt=$('bu
   const d=Object.fromEntries(new FormData(f));if(d._honey)return;delete d._honey;const tx=f.dataset.send+'\n'+Object.entries(d).filter(x=>x[1]).map(([k,v])=>`${k=='email'?'Email':k}: ${v}`).join('\n');bt.disabled=true;const was=bt.textContent;bt.textContent='Sending';const ok=await send(f.dataset.send,d);
   bt.disabled=false;bt.textContent=was;if(L)store.set('sma-client',JSON.stringify({n:d.Name}));
   if(ok&&L){location.href=root.dataset.root+'portal/';return}
-  bt.hidden=ok;af.hidden=false;af.innerHTML=ok?'<h3>Thank you. We have your review</h3><p>We will check it and then add it to the website.</p>':`<h3>We could not send this automatically</h3><p>Please send it on WhatsApp instead. The message is already written for you.</p><div class="row"><a class="btn pri" href="https://wa.me/923167216732?text=${encodeURIComponent(tx)}">Send on WhatsApp</a>${L?go.replace('btn pri','btn'):''}</div>`;af.focus()}});
+  bt.hidden=ok;af.hidden=false;af.innerHTML=ok?`<h3>${f.dataset.done}</h3><p>${f.dataset.next}</p>`:`<h3>We could not send this automatically</h3><p>Please send it on WhatsApp instead. The message is already written for you.</p><div class="row"><a class="btn pri" href="https://wa.me/923167216732?text=${encodeURIComponent(tx)}">Send on WhatsApp</a>${L?go.replace('btn pri','btn'):''}</div>`;af.focus()}});
 if($('#cl-back')){const w=who(),sw=b=>{$('#cl-back').hidden=!b;$('#clform').hidden=b};if(w?.n){$('#cl-name').textContent=w.n;sw(true)}$('#cl-new').onclick=()=>{store.del('sma-client');sw(false);$('#cl-n').focus()}}
 chips();published();
 
