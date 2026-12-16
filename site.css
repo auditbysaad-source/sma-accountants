@@ -161,3 +161,4 @@ form.card .fg+label,form.card .fg+datalist+label{margin-top:16px}
 @media(max-width:640px){.adtabs input{width:100%}}
 .adh>div:first-child{flex:1 1 200px}@media(max-width:640px){.addl{grid-template-columns:105px 1fr}}
 #nf{margin-bottom:18px}#nf h2{font-size:22px}
+.rvs.g2{align-items:start}
