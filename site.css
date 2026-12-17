@@ -167,3 +167,4 @@ form.card .fg+label,form.card .fg+datalist+label{margin-top:16px}
 .chk{display:flex;align-items:baseline;gap:12px;margin-bottom:14px}.chk b{font:700 clamp(84px,11vw,128px)/.95 Montserrat,sans-serif;letter-spacing:-.04em;background:linear-gradient(#4a90e2,#2c6cb8);-webkit-background-clip:text;background-clip:text;color:transparent}.chk span{font:600 20px Montserrat,sans-serif}
 .rep{gap:44px 32px}.rep figure{margin:0}.rep img{display:block;width:100%;border-radius:10px;border:1px solid var(--line);box-shadow:var(--sh)}.rep figcaption{padding:16px 0 0;font-size:16px}
 @media(max-width:640px){.pgs{height:260px}.pgs img{width:170px}}
+.price b{font:700 44px/1.1 Montserrat,sans-serif;letter-spacing:-.02em}
